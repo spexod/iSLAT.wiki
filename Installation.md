@@ -28,7 +28,7 @@ git pull https://github.com/spexod/iSLAT
 ## Installing iSLAT as a python package 
 
 iSLAT can now also be installed as a package using the following process 
-- Run ```pip install -e .``` from the project root (i.e. the directory where the pyproject.toml is located)
+- After installing from git, as shown above, run ```pip install -e .``` from the project root (i.e. the directory where the pyproject.toml is located)
 - Run ```pip install -e git://github.com/spexod/iSLAT.git@{ tag name }#egg={ desired egg name }``` (Untested)
 - In the future, you will be able to pip install as usual
 
