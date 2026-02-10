@@ -25,8 +25,13 @@
 | `Ctrl+F` (or `Cmd+F` on Mac) | Open full spectrum in a new window |
 | `Ctrl+Shift+F` (or `Cmd+Shift+F` on Mac) | Output full spectrum to PDF |
 | `L` | Toggle legend on/off |
+| `A` | Toggle atomic lines on/off |
+| `S` | Toggle saved lines on/off |
+| `M` | Toggle total model on/off |
 | `↑` (Up Arrow) | Select previous molecule in the list |
 | `↓` (Down Arrow) | Select next molecule in the list |
+| `←` (Left Arrow) | Select previous spectrum in a loaded sample |
+| `→` (Right Arrow) | Select next spectrum in a loaded sample |
 
 ---
 
