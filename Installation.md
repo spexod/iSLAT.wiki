@@ -25,7 +25,11 @@ Remember to update the repository from GitHub from time to time (check at the to
 git pull https://github.com/spexod/iSLAT
 ```
 
+## Installing iSLAT as a python package 
+
 iSLAT can now also be installed as a package using the following process 
 - Run ```pip install -e .``` from the project root (i.e. the directory where the pyproject.toml is located)
 - Run ```pip install -e git://github.com/spexod/iSLAT.git@{ tag name }#egg={ desired egg name }``` (Untested)
 - In the future, you will be able to pip install as usual
+
+Once installed as a python package, you can run the command ```iSLAT``` from the terminal and it will launch the GUI.
