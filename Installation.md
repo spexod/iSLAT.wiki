@@ -1,13 +1,15 @@
 # Requirements 
-```numpy>=2.3.5
+
+```
+numpy>=2.3.5
 scipy>=1.16.3
 astropy
 pandas>=2.3.3
 lmfit
 tk
 astroquery
-matplotlib>=3.10.7```
-
+matplotlib>=3.10.7
+```
 
 # Installation and updates
 Download and run the latest version from GitHub:
