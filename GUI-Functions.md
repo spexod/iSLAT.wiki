@@ -28,6 +28,8 @@
 | `A` | Toggle atomic lines on/off |
 | `S` | Toggle saved lines on/off |
 | `M` | Toggle total model on/off |
+| `V` | Toggle the visibility of the currently selected molecule on/off |
+| `Shift+V` | Toggle the visibility of all loaded molecules on/off |
 | `↑` (Up Arrow) | Select previous molecule in the list |
 | `↓` (Down Arrow) | Select next molecule in the list |
 | `←` (Left Arrow) | Select previous spectrum in a loaded sample |
