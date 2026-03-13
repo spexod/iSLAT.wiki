@@ -25,7 +25,7 @@ To launch iSLAT, simply type (if something goes wrong, you might just need to up
 
 ```
 cd iSLAT
-python iSLAT.py
+python iSLAT-launch.py
 ```
 
 Update to the latest version from GitHub:
